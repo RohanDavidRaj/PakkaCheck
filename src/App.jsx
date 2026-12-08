@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
+import pankajPhoto from "./assets/pankaj.png";
 
-const WHATSAPP = "919999999999"; // change to your WhatsApp number
+const WHATSAPP = "9420424760"; // change to your WhatsApp number
 
 const T = {
   en: {
@@ -59,7 +60,7 @@ const T = {
 
 // Sample reviews: get each client's permission before using their real name or photo
 const REVIEWS = [
-  { name: "Pankaj Gargade", img: "", en: "“Her ‘just a friend’ sent good morning texts every day. Turns out he was the ex. So I sent a good bye.”", mr: "“तिचा ‘फक्त मित्र’ रोज गुड मॉर्निंग पाठवायचा. रिपोर्ट म्हणाला तो Ex होता. मग मी पण गुड बाय पाठवला.”" },
+  { name: "Pankaj Gargade", img: pankajPhoto, en: "“Her ‘just a friend’ sent good morning texts every day. Turns out he was the ex. So I sent a good bye.”", mr: "“तिचा ‘फक्त मित्र’ रोज गुड मॉर्निंग पाठवायचा. रिपोर्ट म्हणाला तो Ex होता. मग मी पण गुड बाय पाठवला.”" },
   { name: "Chaitanya Kadam", img: "", en: "“I asked if she had an ex. She asked, ‘What’s an ex?’ The report answered with a dictionary.”", mr: "“मी विचारलं, तुझा Ex होता का? ती म्हणाली, ‘Ex म्हणजे काय?’ रिपोर्टने डिक्शनरीसकट उत्तर दिलं.”" },
   { name: "Rahul, Cidco", img: "", en: "“Everything came out clean. Now even my mother sleeps peacefully.”", mr: "“सगळं स्वच्छ निघालं. आता आई पण निवांत झोपते.”" },
 ];
